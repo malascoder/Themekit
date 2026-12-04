@@ -31,6 +31,19 @@ Themekit/
 ├── img/                  # Image assets and icons
 └── plugins/              # Third-party Bootstrap/UI plugins
 
+## How to Use (No Complex Setup Required)
+1. Click the green **`<> Code`** button on this repository and choose **Download ZIP** (or clone the repository).
+2. Extract the folder on your computer.
+3. Double-click any role page—such as `index_admin.html`, `index_petugas.html`, or `index_siswa.html`—to open and preview it directly in your browser.
+4. Open the `.html` file in any text editor (like Notepad, VS Code, or Sublime Text) to customize headings, navigation links, and table content.
+
+## Documentation
+- [Beginner Customization Guide](docs/customization-guide.md) — Step-by-step instructions for editing page titles, headings, and navigation links in the HTML role pages.
+
+## Credits & License
+- Base UI framework: Bootstrap 4 ThemeKit (MIT License).
+- Multi-role school & payment HTML page adaptations maintained in this repository.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 [![Bootstrap Admin Template](http://themekit.lavalite.org/assets/images/banner.png)](http://themekit.lavalite.org/)
